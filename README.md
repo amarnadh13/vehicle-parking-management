@@ -161,8 +161,6 @@ Exit saved. Status: EXITED
 Slots: [0, 0, 0, 0, 0]
 ```
 
----
-
-## Documentation & Presentation
+--- 
 - **Presentation**: [`docs/Vehicle_Parking_Management_Presentation.pptx`](docs/Vehicle_Parking_Management_Presentation.pptx)
-- **Video Walkthrough Script**: [`docs/VIDEO_SCRIPT.md`](docs/VIDEO_SCRIPT.md)
+
